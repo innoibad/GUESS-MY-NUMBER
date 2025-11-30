@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top">
+        <button id="AgainBtn">Again</button>
+        <p style="font-size: 20px; padding-right: 10px;">(Between 1 and 20)</p>
+    </div>
+    <h1 id="heading">Guess My Number</h1>
+    <div id="line">
+        <button>?</button>
+    </div>
+    <div class="contaner">
+
+        <div class="left">
+            <input type="text" maxlength="2" id="inputVal">
+            <button id="CheckBtn">Check!</button>
+        </div>
+        <div class="right">
+            <p id="StartGuessing">Start guessing...</p>
+            <p>Score: <span id="Score">20</span></p>
+            <p>highscore: <span id="highscore">0</span></p>
+        </div>
+    </div>
+        
+    <script src="app.js"></script>
+</body>
+</html>

@@ -13,14 +13,13 @@ userHighScore.innerHTML = highScore
 
 document.querySelector("#CheckBtn").addEventListener('click' , function(e){
    console.log(userNumber.value)
-  
    if(userNumber.value == guessedNumber){
-
+      
         score++
         startGuessing.innerHTML = 'you won'
         if(score > highScore){
            highScore = score
-          userHighScore.innerHTML = highScore
+           userHighScore.innerHTML = highScore
          }
       }else{
        let difference = guessedNumber - userNumber.value;
@@ -47,13 +46,14 @@ document.querySelector("#CheckBtn").addEventListener('click' , function(e){
          
       }
       
-
+      
       userScore.innerHTML = score
-       
-})
-
-document.querySelector('#AgainBtn').addEventListener('click' , function(){
-let guessedNumber = Math.ceil(Math.random() * 20)
+      
+   })
+   
+   document.querySelector('#AgainBtn').addEventListener('click' , function(){
+   userNumber.value = ''
+ guessedNumber = Math.ceil(Math.random() * 20)
 startGuessing.innerHTML = "Start guessing..."
 score = 20
 userScore.innerHTML = score
